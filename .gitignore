@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.log
+debug_last.html
+history.csv
+flowwow_stat.db
+shops.txt
+flowwow_stat.db-shm
+flowwow_stat.db-wal

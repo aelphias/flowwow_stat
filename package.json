@@ -1,0 +1,31 @@
+{
+  "name": "flowwow-stat",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Парсер счётчика покупок Flowwow в headless Chrome, отправка в Telegram",
+  "main": "dist/flowwow_stat.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/flowwow_stat.js",
+    "run": "npx tsx src/flowwow_stat.ts",
+    "test-parse": "npx tsx src/test_parse.ts",
+    "charts": "node dist/charts-server.js",
+    "charts:dev": "npx tsx src/charts-server.ts"
+  },
+  "bin": {
+    "flowwow-stat": "dist/flowwow_stat.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "puppeteer": "^23.0.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
